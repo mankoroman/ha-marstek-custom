@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.bak
+sensor.py.before_mini_pv
+.DS_Store
