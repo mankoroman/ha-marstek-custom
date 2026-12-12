@@ -1,14 +1,20 @@
 {
   "domain": "marstek",
   "name": "Marstek",
-  "codeowners": ["@MarstekEnergy"],
+  "codeowners": [
+    "@mankoroman"
+  ],
   "config_flow": true,
-  "dependencies": ["network"],
-  "documentation": "https://github.com/MarstekEnergy/ha_marstek",
+  "dependencies": [
+    "network"
+  ],
+  "documentation": "https://github.com/mankoroman/ha-marstek-custom",
   "integration_type": "device",
   "iot_class": "local_polling",
-  "issue_tracker": "https://github.com/MarstekEnergy/ha_marstek/issues",
+  "issue_tracker": "https://github.com/mankoroman/ha-marstek-custom/issues",
   "quality_scale": "bronze",
-  "requirements": ["aiomarstek==0.2.2"],
-  "version": "0.3.0"
+  "requirements": [
+    "aiomarstek==0.2.2"
+  ],
+  "version": "0.4.0"
 }
