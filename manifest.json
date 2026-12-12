@@ -14,7 +14,7 @@
   "issue_tracker": "https://github.com/mankoroman/ha-marstek-custom/issues",
   "quality_scale": "bronze",
   "requirements": [
-    "aiomarstek==0.2.2"
+    "aiomarstek==0.3.2"
   ],
-  "version": "0.4.0"
+  "version": "0.5.0"
 }
